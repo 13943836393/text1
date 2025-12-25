@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/student_dorm?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: user
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  thymeleaf:
+    cache: false
+    
+logging:
+  level:
+    '[com.dorm]': debug
